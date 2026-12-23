@@ -16,7 +16,8 @@ from aiogram.types import (
 BOT_TOKEN = "8774311832:AAHP6dnxbpNQ9adRIWQu4g6kWH-YWxWmfoc"
 
 
-BOT_TOKEN = os.getenv("BOT_TOKEN", "BU_YERGA_YANGI_TOKEN")
+BOT_TOKEN = "8774311832:AAHP6dnxbpNQ9adRIWQu4g6kWH-YWxWmfoc"
+
 ADMIN_ID = 6360246658
 CHANNEL_ID = "@alamvv"
 
