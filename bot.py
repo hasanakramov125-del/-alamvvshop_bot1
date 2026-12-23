@@ -236,7 +236,7 @@ def ad_kb(i, a):
     return InlineKeyboardMarkup(inline_keyboard=[buttons])
 
 
-# ========== KANALGA JOYLASH ==========
+
 
 async def publish_ad(i, delay):
     if delay > 0:
