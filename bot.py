@@ -454,7 +454,7 @@ async def buy_requirements(m: types.Message, state: FSMContext):
         + ("⏳ 2 daqiqadan so'ng joylanadi." if DELAY_SECONDS else "⚡ Kanalga joylanmoqda..."),
         reply_markup=menu(m.from_user.id)
     )
-    asyncio.create_task(publish_ad(i, DELAY_SECONDS))
+asyncio.create_task(publish_ad(i, DELAY_SECONDS))
 @dp.callback_query(F.data.startswith("dr_"))
 async def drop_start(c: types.CallbackQuery, state: FSMContext):
     i = c.data[3:]
