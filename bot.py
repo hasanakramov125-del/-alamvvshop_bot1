@@ -15,7 +15,8 @@ from aiogram.types import (
 
 BOT_TOKEN = "8774311832:AAHP6dnxbpNQ9adRIWQu4g6kWH-YWxWmfoc"
 ADMIN_ID = 6360246658
-CHANNEL_ID = "@alamvv"
+CHANNEL_ID = "@alamvv_shop"
+
 ADMIN_LIST = "@efuzgarand\n@m_azeezz"
 DAILY_LIMIT = 4
 DELAY_SECONDS = 0
