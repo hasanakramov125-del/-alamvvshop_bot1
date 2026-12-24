@@ -122,7 +122,7 @@ def cap_text(a):
         "\n\n<blockquote>"
         "Savdoni garant adminlar bilan qiling!\n\n"
         f"{escape(ADMIN_LIST)}\n\n"
-        "E'lon berish: @alamvvshop_bot1"
+        "E'lon berish: @alamvvshop_bot"
         "</blockquote>"
     )
     if a["tp"] == "s":
